@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 371 371" role="img" aria-labelledby="title desc">
+  <title id="title">Rafik Al-khayyat Store icon mark</title>
+  <desc id="desc">Circular Rafik Al-khayyat Store icon mark.</desc>
+  <rect width="371" height="371" fill="#fbf6ea"/>
+  <circle cx="185.5" cy="185.5" r="149" fill="#fbf6ea" stroke="#566848" stroke-width="4"/>
+  <circle cx="185.5" cy="185.5" r="132" fill="none" stroke="#566848" stroke-width="2"/>
+  <path id="topArc" d="M82 159a108 108 0 0 1 207 0" fill="none"/>
+  <text fill="#2b2c2d" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" letter-spacing="5">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">RAFIK AL-KHAYYAT</textPath>
+  </text>
+  <g transform="translate(110 122)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 43 66 0c5-3 12-3 17 0l66 43" stroke="#566848" stroke-width="9"/>
+    <path d="M11 43h128v78c0 8-7 15-15 15H26c-8 0-15-7-15-15Z" stroke="#566848" stroke-width="5"/>
+    <path d="M11 43c0 10-16 10-16 0m33 0c0 10-16 10-16 0m33 0c0 10-16 10-16 0m33 0c0 10-16 10-16 0m33 0c0 10-16 10-16 0m33 0c0 10-16 10-16 0m33 0c0 10-16 10-16 0" stroke="#566848" stroke-width="5"/>
+    <rect x="64" y="21" width="8" height="8" rx="1" fill="#2b2c2d" stroke="none"/>
+    <rect x="77" y="21" width="8" height="8" rx="1" fill="#2b2c2d" stroke="none"/>
+    <rect x="64" y="34" width="8" height="8" rx="1" fill="#2b2c2d" stroke="none"/>
+    <rect x="77" y="34" width="8" height="8" rx="1" fill="#2b2c2d" stroke="none"/>
+    <path d="M29 70c10-5 30-5 40 0v16c-11 5-29 5-40 0Z" fill="#ead9bd" stroke="#aa9678" stroke-width="2"/>
+    <path d="M26 96h52c7 0 7 10 0 10H26c-7 0-7-10 0-10Z" fill="#f7efe1" stroke="#2b2c2d" stroke-width="3"/>
+    <path d="M26 109h58c7 0 7 11 0 11H26c-7 0-7-11 0-11Z" fill="#566848" stroke="#2b2c2d" stroke-width="2"/>
+    <path d="M27 123h59c7 0 7 11 0 11H27c-7 0-7-11 0-11Z" fill="#c36d4d" stroke="#2b2c2d" stroke-width="2"/>
+    <path d="M102 65c10 8 25 8 35 0l11 11v53h-42V76Z" fill="#fff8ec" stroke="#2b2c2d" stroke-width="3"/>
+    <path d="M120 65v64M109 79h11M109 92h11M109 105h11" stroke="#2b2c2d" stroke-width="2"/>
+    <path d="M120 57c0-8 13-8 13 0 0 5-7 5-7 12" stroke="#2b2c2d" stroke-width="3"/>
+  </g>
+  <text x="64" y="221" fill="#566848" font-family="Georgia, 'Times New Roman', serif" font-size="24">19</text>
+  <text x="284" y="221" fill="#566848" font-family="Georgia, 'Times New Roman', serif" font-size="24">90</text>
+  <circle cx="93" cy="235" r="3" fill="#a65f43"/>
+  <circle cx="278" cy="235" r="3" fill="#a65f43"/>
+  <text x="185.5" y="300" text-anchor="middle" fill="#a65f43" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" letter-spacing="13">STORE</text>
+</svg>

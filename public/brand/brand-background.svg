@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1298 357" role="img" aria-labelledby="title desc">
+  <title id="title">Rafik Al-khayyat Store brand banner</title>
+  <desc id="desc">Wide Rafik Al-khayyat Store mark with clothing and home textile illustration.</desc>
+  <rect width="1298" height="357" fill="#fbf6ea"/>
+  <rect x="1" y="1" width="1296" height="355" fill="none" stroke="#2b2c2d" stroke-width="2"/>
+  <g transform="translate(94 50)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 74 137 2c8-5 18-5 26 0l101 72" stroke="#566848" stroke-width="15"/>
+    <path d="M51 74h197v122c0 12-10 22-22 22H73c-12 0-22-10-22-22Z" stroke="#566848" stroke-width="7"/>
+    <path d="M52 74c0 15-25 15-25 0m51 0c0 15-25 15-25 0m51 0c0 15-25 15-25 0m51 0c0 15-25 15-25 0m51 0c0 15-25 15-25 0m51 0c0 15-25 15-25 0m51 0c0 15-25 15-25 0m51 0c0 15-25 15-25 0" stroke="#566848" stroke-width="7"/>
+    <rect x="132" y="35" width="11" height="11" rx="2" fill="#2b2c2d" stroke="none"/>
+    <rect x="150" y="35" width="11" height="11" rx="2" fill="#2b2c2d" stroke="none"/>
+    <rect x="132" y="53" width="11" height="11" rx="2" fill="#2b2c2d" stroke="none"/>
+    <rect x="150" y="53" width="11" height="11" rx="2" fill="#2b2c2d" stroke="none"/>
+    <path d="M82 113c15-7 47-7 62 0v25c-17 7-45 7-62 0Z" fill="#ead9bd" stroke="#aa9678" stroke-width="3"/>
+    <path d="M74 151h78c11 0 11 16 0 16H74c-11 0-11-16 0-16Z" fill="#f7efe1" stroke="#2b2c2d" stroke-width="4"/>
+    <path d="M75 170h86c12 0 12 18 0 18H75c-12 0-12-18 0-18Z" fill="#566848" stroke="#2b2c2d" stroke-width="3"/>
+    <path d="M76 190h89c12 0 12 18 0 18H76c-12 0-12-18 0-18Z" fill="#c36d4d" stroke="#2b2c2d" stroke-width="3"/>
+    <path d="M191 103c16 13 39 13 55 0l17 17v82h-64v-82Z" fill="#fff8ec" stroke="#2b2c2d" stroke-width="4"/>
+    <path d="M218 103v99M202 122h17M202 141h17M202 160h17" stroke="#2b2c2d" stroke-width="3"/>
+    <path d="M219 90c0-13 20-13 20 0 0 8-10 8-10 18" stroke="#2b2c2d" stroke-width="4"/>
+    <path d="M164 205c21 14 51 14 72 0" stroke="#2b2c2d" stroke-width="3"/>
+    <path d="M157 162c24 11 32 34 24 62" stroke="#566848" stroke-width="7"/>
+    <path d="M181 206c14-8 31-5 41 7" stroke="#566848" stroke-width="7"/>
+  </g>
+  <line x1="388" y1="84" x2="388" y2="304" stroke="#566848" stroke-width="2"/>
+  <text x="435" y="151" fill="#2b2c2d" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="600" letter-spacing="1">Rafik Al-khayyat</text>
+  <line x1="462" y1="197" x2="630" y2="197" stroke="#566848" stroke-width="2"/>
+  <text x="665" y="214" fill="#a65f43" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="26">STORE</text>
+  <line x1="953" y1="197" x2="1120" y2="197" stroke="#566848" stroke-width="2"/>
+  <text x="577" y="266" fill="#466044" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="50" font-weight="700">محل رفيق الخياط</text>
+  <path d="M483 301c40 18 83-20 125-3 16 7 30 4 40-8" fill="none" stroke="#c36d4d" stroke-width="2" stroke-dasharray="8 7"/>
+  <text x="680" y="325" fill="#566848" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="12">SINCE 1990</text>
+  <g transform="translate(1026 276)" fill="none" stroke="#a65f43" stroke-width="4" stroke-linecap="round">
+    <path d="M0 0h22M0 8h22M0 16h22M0 24h22"/>
+    <path d="M3-8h16M3 32h16"/>
+  </g>
+</svg>
